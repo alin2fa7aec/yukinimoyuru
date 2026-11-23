@@ -24,6 +24,13 @@
       flake = false;
     };
 
+    # Photo library viewer served by hosts/desktop/lumier.nix. Try uncommitted changes with
+    # --override-input lumier path:/home/alin/src/lumier
+    lumier = {
+      url = "github:alin2fa7aec/lumier";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";

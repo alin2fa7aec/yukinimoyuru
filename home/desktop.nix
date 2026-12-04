@@ -156,7 +156,8 @@ in
       exec = "${pkgs.swaynotificationcenter}/bin/swaync";
     };
 
-    # Turn off the monitors after 36 minutes of inactivity and lock at 49 minutes. Also lock before sleep and on loginctl lock-session.
+    # Turn off the monitors after 36 minutes of inactivity and lock at 49 minutes. Also lock on loginctl lock-session.
+    # Suspend does not lock, so resuming needs no password; only the login at boot asks for it.
     # While waybar's idle_inhibitor is on, niri does not report idleness, so neither happens.
     # Start swaylock only if it is not already running, so it is not started again while locked
     swayidle =
@@ -173,8 +174,6 @@ in
           "${pkgs.niri}/bin/niri msg action power-off-monitors"
           "timeout"
           "2940"
-          lock
-          "before-sleep"
           lock
           "lock"
           lock

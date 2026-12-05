@@ -30,5 +30,10 @@
       port = 8080;
       source = "/srv/photos";
     };
+    museums.carried = {
+      port = 8081;
+      source = "/srv/carried";
+      manifest = ".lumier.yaml";
+    };
   };
 }

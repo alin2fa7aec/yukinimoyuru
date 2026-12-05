@@ -18,7 +18,7 @@ in
 
   options.yuki.photoMuseums = with lib; {
     # The collections and the manifests are data, not configuration, so neither is kept in a repository.
-    # The manifests live here as <name>.yaml and the collections are mounted under library/
+    # The collections are mounted under library/, and a manifest lives here as <name>.yaml unless it is kept in its collection
     dataDir = mkOption {
       type = types.str;
       default = "/srv/lumier";
@@ -49,6 +49,16 @@ in
                 default = name;
                 description = "Name of the mount point under dataDir/library.";
               };
+              manifest = mkOption {
+                type = types.nullOr types.str;
+                default = null;
+                example = ".lumier.yaml";
+                description = ''
+                  Manifest path relative to source, for a collection that carries its own manifest
+                  so whoever fills the collection can edit both in one place.
+                  null reads dataDir/<name>.yaml instead.
+                '';
+              };
             };
           }
         )
@@ -69,7 +79,12 @@ in
       # Strings, not paths: a path would copy the collection into the store.
       # The manifest is read from disk, so edits apply with `systemctl reload lumier-<name>` without a rebuild
       root = rootOf museum;
-      manifest = "${cfg.dataDir}/${name}.yaml";
+      # Read through the read-only mount, as the lumier user cannot reach into the source's home directory
+      manifest =
+        if museum.manifest == null then
+          "${cfg.dataDir}/${name}.yaml"
+        else
+          "${rootOf museum}/${museum.manifest}";
     }) cfg.museums;
 
     fileSystems = forEach (

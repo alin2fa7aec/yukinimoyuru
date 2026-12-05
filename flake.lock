@@ -61,11 +61,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795437299,
-        "narHash": "sha256-8FeG6fx3chfS3OVdvXs9NU0QFSGIRic0Su+oMqGfS5k=",
+        "lastModified": 1796444968,
+        "narHash": "sha256-4KbRESYlyMmOdEfzIRmkQeAKA7kE/HoYcV2JdTvcmC8=",
         "owner": "alin2fa7aec",
         "repo": "lumier",
-        "rev": "ca8bd6c5b876473af4e25bb53c5bb5111a9becfd",
+        "rev": "e8c970d4fb9f84fcec14809413f26d15dfa8827d",
         "type": "github"
       },
       "original": {
@@ -109,10 +109,10 @@
     "private": {
       "flake": false,
       "locked": {
-        "lastModified": 1795867147,
-        "narHash": "sha256-w21+qlG0YPKuXqAEPtru5U8hCrGVoG1ptN7rX3jtk+M=",
-        "rev": "d636d5a23988ec097f4e28aa8285644e065cdf0a",
-        "revCount": 3,
+        "lastModified": 1796445644,
+        "narHash": "sha256-Q/PcxEnnbap1e5sduyMTko50ua1sStCnmWet56oiHbk=",
+        "rev": "1ded69287c056ab255c0957b156e36dcf3d84a9d",
+        "revCount": 4,
         "type": "git",
         "url": "file:///etc/nixos"
       },

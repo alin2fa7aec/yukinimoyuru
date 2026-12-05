@@ -3,11 +3,11 @@
     "dotfiles": {
       "flake": false,
       "locked": {
-        "lastModified": 1795864249,
-        "narHash": "sha256-92fTg1DAjhBEv67VjC30fmJoUi/qEboIrVZXt4JeHf8=",
+        "lastModified": 1796447510,
+        "narHash": "sha256-nMHOxZ8wPvSvZqLF/pHgp4RRhoK6KCefZIVW5bxDrjA=",
         "owner": "alin2fa7aec",
         "repo": "dotfiles",
-        "rev": "f219e13e52002519f6a4275c066ed3e3f2cde340",
+        "rev": "9263e64a3f84ae643d9aaa360b7e9f4c5011a82e",
         "type": "github"
       },
       "original": {
@@ -109,10 +109,10 @@
     "private": {
       "flake": false,
       "locked": {
-        "lastModified": 1796445644,
-        "narHash": "sha256-Q/PcxEnnbap1e5sduyMTko50ua1sStCnmWet56oiHbk=",
-        "rev": "1ded69287c056ab255c0957b156e36dcf3d84a9d",
-        "revCount": 4,
+        "lastModified": 1796447165,
+        "narHash": "sha256-bgH9NG5eEzd3E7iab5Gf8yucC6W7A+jekOu3hCyEZag=",
+        "rev": "b408f7060b9b1b99a1ecdfef5f3084992f3af736",
+        "revCount": 5,
         "type": "git",
         "url": "file:///etc/nixos"
       },

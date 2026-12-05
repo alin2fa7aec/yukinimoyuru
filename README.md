@@ -18,7 +18,7 @@ NixOS configuration for my desktop PC (hostname `yukiwari`). The system and the 
 | Path | Contents |
 | --- | --- |
 | `flake.nix` | Entry point. Defines `nixosConfigurations.yukiwari` and puts the layers below together |
-| `modules/` | Modules with options and no values of their own (`nixos/`: the user, kanata, the LAN file share, the lumier photo museums; `home/`: the dotfiles checkout, the monitors, rclone mounts) |
+| `modules/` | Modules with options and no values of their own (`nixos/`: the user, kanata, the LAN file share, the lumier photo museums; `home/`: the dotfiles checkout, the monitors, rclone mounts, a Claude Code session driven through channels) |
 | `hosts/desktop/` | System configuration (`configuration.nix`) |
 | `home/` | User environment via home-manager. `default.nix` imports one module per area: `desktop.nix` (the niri session), `theme.nix`, `shell.nix`, `tools.nix`, `claude.nix` |
 | `pkgs/` | Packages not available in nixpkgs |

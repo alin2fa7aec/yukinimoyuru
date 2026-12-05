@@ -2,6 +2,7 @@
 # the values come from the private input (see flake.nix)
 {
   imports = [
+    ./claude-channel.nix
     ./desktop-outputs.nix
     ./dotfiles.nix
     ./rclone-mounts.nix

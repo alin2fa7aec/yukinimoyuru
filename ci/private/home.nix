@@ -15,4 +15,6 @@
   };
 
   yuki.rcloneMounts.example.mountpoint = "%h/cloud";
+
+  yuki.claudeChannel.directory = "/home/user/shared";
 }

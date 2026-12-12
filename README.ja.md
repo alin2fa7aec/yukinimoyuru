@@ -18,7 +18,7 @@
 | パス | 内容 |
 | --- | --- |
 | `flake.nix` | エントリーポイント。`nixosConfigurations.yukiwari` を定義し、以下の層を組み合わせる |
-| `modules/` | option を宣言するだけで値を持たないモジュール (`nixos/`: ユーザー、kanata、LAN のファイル共有、lumier の写真ミュージアム。`home/`: dotfiles のチェックアウト、モニター、rclone のマウント) |
+| `modules/` | option を宣言するだけで値を持たないモジュール (`nixos/`: ユーザー、kanata、LAN のファイル共有、lumier の写真ミュージアム、tailnet 上の Vaultwarden。`home/`: dotfiles のチェックアウト、モニター、rclone のマウント) |
 | `hosts/desktop/` | システム設定 (`configuration.nix`) |
 | `home/` | home-manager によるユーザー環境。`default.nix` が領域ごとのモジュールを読み込む: `desktop.nix` (niri のセッション), `theme.nix`, `shell.nix`, `tools.nix`, `claude.nix` |
 | `pkgs/` | nixpkgs に無いパッケージ |

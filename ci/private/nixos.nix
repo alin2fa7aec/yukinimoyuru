@@ -36,4 +36,9 @@
       manifest = ".lumier.yaml";
     };
   };
+
+  yuki.vaultwarden = {
+    enable = true;
+    domain = "host.example.ts.net";
+  };
 }

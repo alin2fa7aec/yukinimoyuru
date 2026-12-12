@@ -109,10 +109,10 @@
     "private": {
       "flake": false,
       "locked": {
-        "lastModified": 1796447165,
-        "narHash": "sha256-bgH9NG5eEzd3E7iab5Gf8yucC6W7A+jekOu3hCyEZag=",
-        "rev": "b408f7060b9b1b99a1ecdfef5f3084992f3af736",
-        "revCount": 5,
+        "lastModified": 1797035820,
+        "narHash": "sha256-/t9C3sJ0pw++23N8Ak5o9Z1yRajC+fttHHUnErW+s1g=",
+        "rev": "ccf1b0fad63ff55ca41b3a283388ea234110b398",
+        "revCount": 6,
         "type": "git",
         "url": "file:///etc/nixos"
       },

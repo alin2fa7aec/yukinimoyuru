@@ -6,6 +6,7 @@
     ./kanata.nix
     ./lan-share.nix
     ./photo-museums.nix
+    ./vaultwarden.nix
   ];
 
   options.yuki = {

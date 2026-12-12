@@ -3,11 +3,11 @@
     "dotfiles": {
       "flake": false,
       "locked": {
-        "lastModified": 1796447510,
-        "narHash": "sha256-nMHOxZ8wPvSvZqLF/pHgp4RRhoK6KCefZIVW5bxDrjA=",
+        "lastModified": 1797077890,
+        "narHash": "sha256-3QTVYCPhwZtPLffCNon3Dsh3RZ6fNFBteYvGFGIR0eg=",
         "owner": "alin2fa7aec",
         "repo": "dotfiles",
-        "rev": "9263e64a3f84ae643d9aaa360b7e9f4c5011a82e",
+        "rev": "90e403a7c93b29982b47f9bc53c96e1e121fdba4",
         "type": "github"
       },
       "original": {
@@ -141,11 +141,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795862922,
-        "narHash": "sha256-r481Ou+AK7s0PC8rX21cimVq+4BK69uWjvmhjEfj0gE=",
+        "lastModified": 1797077884,
+        "narHash": "sha256-72C4yOPcNcxcsUipRhk0L7kCMz7xGlENys7jAXihqhQ=",
         "owner": "alin2fa7aec",
         "repo": "toyomu",
-        "rev": "37a5afd7217308fc72dfeccaeb76b1ced7ee15ed",
+        "rev": "c6bd7a0cef59da9c52fc80ae780b6006931261c3",
         "type": "github"
       },
       "original": {

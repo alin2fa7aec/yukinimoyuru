@@ -41,4 +41,6 @@
     enable = true;
     domain = "host.example.ts.net";
   };
+
+  yuki.tailnetSsh.enable = true;
 }

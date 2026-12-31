@@ -98,9 +98,9 @@
         if time == 0 then
           time = ""
         elseif os.date("%Y", time) == os.date("%Y") then
-          time = os.date("%b %d %H:%M", time)
+          time = os.date("%m-%d %H:%M", time)
         else
-          time = os.date("%b %d  %Y", time)
+          time = os.date("%Y-%m-%d", time)
         end
 
         local size = self._file:size()

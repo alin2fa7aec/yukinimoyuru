@@ -19,8 +19,11 @@
   # The lint runs from the PostToolUse hook, so unlike other placed files it stays pinned in the store
   # and changes only on a rebuild
   home.file.".claude/writing-lint.nu".source = dotFile "claude/writing-lint.nu";
+  # The lint looks for this list next to itself and skips the word check without it
+  home.file.".claude/writing-lint-words.toml".source = dotFile "claude/writing-lint-words.toml";
   home.file.".claude/CLAUDE.md".source = liveDot "claude/CLAUDE.md";
   home.file.".claude/skills/commit-message".source = liveDot "claude/skills/commit-message";
+  home.file.".claude/skills/code-doc-content".source = liveDot "claude/skills/code-doc-content";
   home.file.".claude/keybindings.json".source = liveDot "claude/keybindings.json";
   home.file.".claude/statusline.sh".source = liveDot "claude/statusline.sh";
 

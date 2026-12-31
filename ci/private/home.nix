@@ -16,5 +16,14 @@
 
   yuki.rcloneMounts.example.mountpoint = "%h/cloud";
 
-  yuki.claudeChannel.directory = "/home/user/shared";
+  yuki.claudeChannels = {
+    shared = {
+      directory = "/home/user/shared";
+      linkRules = true;
+    };
+    notes = {
+      directory = "/home/user/notes";
+      environment.DISCORD_STATE_DIR = "/home/user/.claude/channels/discord-notes";
+    };
+  };
 }

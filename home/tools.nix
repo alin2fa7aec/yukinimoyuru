@@ -66,6 +66,8 @@
     settings = {
       ui.default-command = "log";
       ui.editor = "vim";
+      # jj commit leaves an empty working-copy commit on top, so advance bookmarks to the one below it
+      revsets.bookmark-advance-to = "@-";
     };
   };
 
